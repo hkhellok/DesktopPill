@@ -82,6 +82,18 @@ namespace DesktopPill
         [STAThread]
         static void Main()
         {
+            // 单实例：开机自启 + 手动启动同时存在时，不会叠出两个胶囊
+            bool fresh;
+            using (System.Threading.Mutex one = new System.Threading.Mutex(true, "DesktopPill.SingleInstance.v1", out fresh))
+            {
+                if (!fresh) return;
+                Run();
+                GC.KeepAlive(one);
+            }
+        }
+
+        static void Run()
+        {
             Native.SetProcessDPIAware();
             try { Vdm = (IVirtualDesktopManager)new CVirtualDesktopManager(); } catch { }
             Refresh();
