@@ -13,6 +13,8 @@ Windows 虚拟桌面的极简指示器：屏幕顶部中央一颗深色胶囊，
 - **滚轮切换**：光标在热区内滚动滚轮 → 切上/下一个桌面，并吞掉这次滚轮（不会带着背后的窗口一起滚）
 - **零依赖**：单个 `.cs` 文件，用系统的 `csc.exe` 编译，不需要 .NET SDK、不需要 Visual Studio
 
+> 它是为了让 [VirtualDesktopSwitcher](https://github.com/choyy/VirtualDesktopSwitcher)（MIT）那排「◉ ○ ◌」符号不再挡在壁纸上而写的：胶囊自带背景，壁纸是亮是暗都读得清。两者可以一起用（VDS 管热键，DesktopPill 管显示），也可以只用其中一个。
+
 ## 它是怎么知道当前桌面的
 
 读注册表（比任何未公开 COM 接口都稳，任务视图点选、触控板手势都能跟上）：
