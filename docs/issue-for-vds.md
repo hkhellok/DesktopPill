@@ -1,4 +1,6 @@
-# 给 VDS 提的 issue（草稿，可直接粘贴）
+# 给 VDS 提的 issue：已提交
+
+> 已提交为 https://github.com/choyy/VirtualDesktopSwitcher/issues/28 （2026-11-27）
 
 仓库：https://github.com/choyy/VirtualDesktopSwitcher
 
